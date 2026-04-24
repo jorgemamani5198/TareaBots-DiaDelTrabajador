@@ -1,0 +1,61 @@
+.contenedor{
+    background-color: orange;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 4fr 3fr 1fr;
+    grid-template-areas: "tit tit tit tit"
+                         "menu menu menu menu"
+                         "car1 car2 carr carr"
+                         "car3 car3 car4 car4"
+                         "pie pie pie pie";
+}
+.tit{
+    background-color: yellow;
+    grid-area: tit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+h1{
+    color: rgb(48, 44, 44);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px;
+}
+.menu{
+    background-color: chocolate;
+    grid-area: menu;
+}
+.car1{
+    background-color: rgb(177, 210, 30);
+    grid-area: car1;
+}
+.car2{
+    background-color: rgb(177, 210, 30);
+    grid-area: car2;
+}
+.carr{
+    background-color: rgb(177, 210, 30);
+    grid-area: carr;
+}
+.car3{
+    background-color: rgb(177, 210, 30);
+    grid-area: car3;
+}
+.car4{
+    background-color: rgb(177, 210, 30);
+    grid-area: car4;
+}
+.pie{
+    background-color: yellow;
+    grid-area: pie;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h5{
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 10px;
+}
